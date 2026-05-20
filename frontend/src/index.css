@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply border-gray-200; }
+  body { @apply bg-[#f2f2f2] text-[#25282b] font-['Inter']; }
+}
+
+@layer components {
+  .btn-pill { @apply rounded-[60px] px-8 py-3 font-medium transition-all duration-200; }
+  .btn-pill-sm { @apply rounded-[60px] px-6 py-2.5 text-sm font-medium transition-all duration-200; }
+  .card-voda { @apply bg-white rounded-[6px] border border-gray-100; }
+  .sidebar-link { @apply flex items-center gap-3 px-4 py-2.5 text-sm text-[#7e7e7e] hover:text-[#25282b] hover:bg-[#f2f2f2] transition-all duration-200 border-l-2 border-transparent; }
+  .sidebar-link-active { @apply text-[#e60000] bg-[#fff0f0] border-l-2 border-[#e60000] font-semibold; }
+  .input-voda { @apply w-full rounded-[6px] border border-[#bebebe] px-4 py-2.5 text-sm text-[#25282b] placeholder-[#bebebe] outline-none focus:border-[#e60000] focus:ring-1 focus:ring-[#e60000]/20 transition-all; }
+  .select-voda { @apply w-full rounded-[6px] border border-[#bebebe] px-3 py-2.5 text-sm text-[#25282b] outline-none focus:border-[#e60000] focus:ring-1 focus:ring-[#e60000]/20 transition-all bg-white; }
+}

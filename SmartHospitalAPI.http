@@ -1,0 +1,39 @@
+@baseUrl = http://localhost:5036/api
+@token = your-jwt-token-here
+
+### Login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Admin@123"
+}
+
+### Dashboard Stats
+GET {{baseUrl}}/dashboard/stats
+Authorization: Bearer {{token}}
+
+### Patients
+GET {{baseUrl}}/patients?page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Doctors
+GET {{baseUrl}}/doctors?page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Appointments
+GET {{baseUrl}}/appointments?page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Queue
+GET {{baseUrl}}/queue
+Authorization: Bearer {{token}}
+
+### Departments
+GET {{baseUrl}}/departments
+Authorization: Bearer {{token}}
+
+### Activity Logs
+GET {{baseUrl}}/activitylogs?page=1&pageSize=20
+Authorization: Bearer {{token}}

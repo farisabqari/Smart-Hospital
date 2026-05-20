@@ -1,0 +1,27 @@
+{
+  "name": "SmartHospital Healthcare Management System",
+  "short_name": "SmartHospital",
+  "description": "Enterprise-grade hospital management system for staff, doctors, and administrators",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e60000",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/images/hero-hospital.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/hero-hospital.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["healthcare", "medical", "productivity"],
+  "lang": "en",
+  "scope": "/"
+}
